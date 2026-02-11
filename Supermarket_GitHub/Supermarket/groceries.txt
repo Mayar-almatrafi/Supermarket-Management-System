@@ -1,0 +1,5 @@
+Apples,2.99,Fruits,10
+Bread,4.25,Bakery,5
+Milk,3.79,Dairy,2
+Broccoli,2.50,Vegetables,8
+Pasta,2.29,Grains,4
